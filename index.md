@@ -4,7 +4,7 @@ layout: default
 
 ## 最新文章
 
-[文章索引（按分类/标签）](/archive/) · [RSS 订阅](/feed.xml)
+[RSS 订阅](/feed.xml)
 
 {% for post in site.posts %}
 {% assign year = post.date | date: "%Y" %}
