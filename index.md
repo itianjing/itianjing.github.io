@@ -2,10 +2,6 @@
 layout: default
 ---
 
-## 最新文章
-
-[RSS 订阅](/feed.xml)
-
 {% for post in site.posts %}
 {% assign year = post.date | date: "%Y" %}
 {% if year != current_year %}
